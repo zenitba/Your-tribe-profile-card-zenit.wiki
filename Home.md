@@ -1,5 +1,4 @@
 
-Home 🏡
 **💬 Welkom bij de your-tribe-for-life-profile-card wiki!**
 
 **🗺 Vind je weg door deze wiki**
