@@ -1,0 +1,1 @@
+De webiste staat live op Vercel: https://your-tribe-for-life-profile-card-three.vercel.app
