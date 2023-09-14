@@ -22,3 +22,47 @@ Ik heb SvelteKit en Prismic geïnstalleerd door middel van de YouTube filmpjes e
 
 5.Nadat je de slices hebt gemaakt, push je ze bij 'Changes'.
 
+### Profile Card
+
+Ik heb gebruik gemaak van **custom properties**.
+
+```css
+:root {
+    ---black: #000000;
+    ---white: #ffffff;
+    ---zalm-kleur: #fecaca;
+    ---geel: #ffd877;
+}
+```
+
+Voor **performance** heb ik `width` en `height` gegeven aan de img.
+
+```html
+<img class="round" src="{ data.zenit.url }" width="100px" height="100px" alt="photo"/>
+```
+
+De data is refetch van Prismic.
+
+```html
+<main>
+	<div class="card-container">
+		<span class="pro">{data.label}</span>
+		<!-- svelte-ignore a11y-img-redundant-alt -->
+		<img class="round" src="{ data.zenit.url }" width="100px" height="100px" alt="photo"/>
+		<h3>{data.title}</h3>
+		<p>{ data.bio[0].text }<br/></p>
+                <h4>{data.locatie}</h4>
+		<div class="buttons">
+	        <button class="primary">{data.message}</button>
+		<button class="primary ghost"> {data.follow}</button>
+		</div>
+		<div class="skills">
+	        <h4>{data.skill}</h4>
+	        <ul>
+		<li>{ data.skills[0].text}</li>
+		</ul>
+	        </div>
+	</div>
+</main>
+```
+
